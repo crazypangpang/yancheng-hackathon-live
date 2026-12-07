@@ -24,7 +24,7 @@ function show(n) {
     b.classList.toggle("past", i < index);
     b.setAttribute("aria-current", String(i === index));
   });
-  document.querySelector(".community-mini").hidden = slides[index].classList.contains("close");
+  document.querySelector(".corner-codes").hidden = slides[index].matches(".welcome, .close");
   prev.disabled = index === 0;
   next.disabled = index === slides.length - 1;
   history.replaceState(null, "", "#" + (index + 1));
@@ -189,14 +189,16 @@ stageBtns.forEach(
 );
 
 const photoView = document.querySelector(".photo-view");
-const communityButton = document.querySelector(".community-mini");
-communityButton.onclick = () => {
-  const img = photoView.querySelector("img");
-  img.src = communityButton.querySelector("img").src;
-  img.alt = "赛事交流群二维码";
-  photoView.querySelector("p").textContent = "扫码进赛事交流群";
-  photoView.showModal();
-};
+for (const button of document.querySelectorAll(".corner-codes button, .welcome-codes button")) {
+  const source = button.querySelector("img");
+  button.onclick = () => {
+    const img = photoView.querySelector("img");
+    img.src = source.src;
+    img.alt = source.alt;
+    photoView.querySelector("p").textContent = button.dataset.caption;
+    photoView.showModal();
+  };
+}
 for (const img of document.querySelectorAll(".photos img")) {
   const caption = img.closest("figure").querySelector("figcaption").textContent;
   const open = document.createElement("button");
