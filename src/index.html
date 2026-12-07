@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a101c" />
+    <title>开放引力 OPC 黑客松 · 盐城站</title>
+    <link rel="stylesheet" href="slides.css" />
+  </head>
+  <body>
+    <main class="stage" aria-label="盐城黑客松演示稿">
+      <header class="meta">
+        <span class="sig"><i class="mark"></i>OPEN GRAVITY</span><span class="place">盐城站</span>
+      </header>
+      <section class="slide cover on" aria-label="赛事封面">
+        <div class="art"></div>
+        <svg class="cover-orbit" viewBox="0 0 1280 720" aria-hidden="true">
+          <g transform="translate(762 222) rotate(-16)">
+            <ellipse class="trail faint" rx="236" ry="83" pathLength="1000" />
+            <ellipse class="trail core" rx="236" ry="83" pathLength="1000" />
+            <ellipse class="trail spark" rx="236" ry="83" pathLength="1000" />
+          </g>
+        </svg>
+        <div class="pad enter">
+          <div class="section">盐城站　赛事预热直播</div>
+          <h1>开放引力 OPC<span>黑客松大赛</span></h1>
+          <div class="cover-dates">
+            <p><span>直播时间</span>2026.12.03　20:00</p>
+            <p><span>报名开放时间</span>2026.12.02 起</p>
+          </div>
+          <p class="formal">暨盐城市经济技术开发区全球「创新创业」大赛</p>
+        </div>
+        <div class="org-credits">
+          <div class="org-row">
+            <b>指导单位</b>
+            <div class="guide-lock">
+              <img alt="盐城经开区组织部标识" src="assets/branding/yancheng-organization.png" /><strong
+                >盐城经开区组织部</strong
+              >
+            </div>
+          </div>
+          <div class="org-row">
+            <b>主办单位</b>
+            <div class="host-lock">
+              <img alt="盐东方产业投资集团有限公司" src="assets/branding/yandongfang.png" /><img
+                alt="开放传神 OpenCSG"
+                src="assets/branding/opencsg.png"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="slide" aria-label="我们是谁">
+        <div class="ambient"></div>
+        <div class="pad identity">
+          <canvas class="orbit-art" aria-hidden="true"></canvas>
+          <div class="enter">
+            <div class="section">我们是谁</div>
+            <h2>开放传神<span class="latin">OpenCSG</span></h2>
+            <p class="lead quote">我们做开源 AI 社区，也帮企业和科研团队搭建大模型平台。</p>
+          </div>
+          <div class="facts enter late">
+            <div class="fact">
+              <small>股东与投资方</small>
+              <p>黄海金控、徐汇资本、静安资本、<br />市北高新、中数百生、联想创投等</p>
+            </div>
+            <div class="fact">
+              <small>服务客户</small>
+              <p>工信部、宁德时代、B站、米哈游、<br />中国联通、中国移动等</p>
+              <p class="sub">已服务 100 多家企业客户</p>
+            </div>
+            <div class="fact">
+              <small>项目孵化</small>
+              <p><strong class="fund-value">2</strong> 亿元产业基金</p>
+              <p class="sub">长江数据基金会及多个孵化器，为创业团队对接资金与场地。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="slide events" aria-label="赛事记录">
+        <div class="pad">
+          <div class="section">赛事记录</div>
+          <h2 class="enter">从 WAIC 到盐城</h2>
+          <div class="photos enter late">
+            <figure>
+              <img src="assets/photos/waic-final.jpg" alt="WAIC 独立先锋挑战赛总决赛现场合影" />
+              <figcaption>我们联合承办了 WAIC Future Tech OPC 独立先锋挑战赛</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/photos/skillathon-final.jpg" alt="智极松现场合影" />
+              <figcaption>2026 智极松 AI Skillathon 决赛现场</figcaption>
+            </figure>
+          </div>
+          <p class="eventline">这一站，我们和盐东方产业投资集团一起办。</p>
+        </div>
+      </section>
+      <section class="slide entry" aria-label="招募范围与参赛方式">
+        <div class="ambient"></div>
+        <div class="buddy-console">
+          <div class="console-head"><i></i> OPC / 像素工坊 <span>● ONLINE</span></div>
+          <div class="buddy-screen">
+            <canvas width="168" height="80" aria-label="盐城湿地像素搭子"></canvas>
+            <div class="pixel-readout">
+              <span>BUILD <b>001</b></span
+              ><strong aria-live="polite">丹顶鹤</strong>
+            </div>
+          </div>
+          <div class="console-keys">
+            <span>YANCHENG / OPC</span><button type="button" class="compile">▶ 编译搭子</button>
+          </div>
+        </div>
+        <div class="pad">
+          <h2>招募 6–80 岁、<br />有思考能力的碳基生命！</h2>
+          <p class="lead">零基础也能玩。单人/组队都可以，题目自选。</p>
+          <div class="twocol">
+            <div class="step">
+              <small>报名</small>
+              <h3>一段话讲清想法</h3>
+            </div>
+            <div class="step">
+              <small>交作品</small>
+              <h3>链接、GitHub、PPT 或 Demo</h3>
+            </div>
+          </div>
+        </div>
+        <aside class="kindergarten-note">
+          <div>
+            <b>幼儿园的小朋友能报名吗？</b>
+            <p>满 6 岁就可以。</p>
+          </div>
+          <img
+            alt="搜索结果节选：未来幼儿园的智慧蜕变，AI 赋能教育新生态"
+            src="assets/screenshots/kindergarten-ai.jpg"
+          />
+        </aside>
+      </section>
+      <section class="slide reading-page tweet-page" aria-label="Paul Graham 三条推特原帖">
+        <div class="pad">
+          <div class="section">选题灵感</div>
+          <h2>先想一件你希望变简单的事</h2>
+          <div class="tweet-spread">
+            <button class="source-open original-thread" aria-label="放大三条推特的完整截图">
+              <img
+                id="pg-source"
+                src="assets/screenshots/paul-graham-thread.png"
+                alt="Paul Graham 4 月 24 日连续发布的三条推特原帖完整截图"
+              />
+            </button>
+            <div class="thread-translation">
+              <small>Paul Graham　/　YC 联合创始人</small>
+              <p>
+                对想创业的人来说，最大的机会是 AI。但最被低估的机会，可能恰恰是那些与 AI
+                无关的点子。所以，如果你有一个这样的好点子，就去做吧，因为别人很可能会忽略它。
+              </p>
+              <p>
+                而且，起初与 AI 无关的点子，最后很可能也会用上 AI。做着做着，你也许会发现，有办法用
+                AI 把它的潜力放大十倍。到那时，这条路上只有你一个人。
+              </p>
+              <p>
+                唯一的麻烦是，与 AI
+                无关的项目，融资也许会难一点。但也只是一点。相比创始人在做什么，投资人更在意的是创始人有多厉害。他们本就该这样判断。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="slide cash" aria-label="奖金与激励">
+        <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="pad">
+          <div class="section">赛事奖励</div>
+          <h2 class="reward-title">30 强都有现金奖，共 <em>50 万元</em></h2>
+          <table class="cash-list" aria-label="九项现金奖及评选条件">
+            <thead>
+              <tr>
+                <th>奖项</th>
+                <th>名额</th>
+                <th>每队奖金（税前）</th>
+                <th>评选重点</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">一等奖 · 引力领航奖</th>
+                <td>1 队</td>
+                <td>20.00 万</td>
+                <td>决赛综合成绩第 1 名</td>
+              </tr>
+              <tr>
+                <th scope="row">二等奖 · 智创先锋奖</th>
+                <td>1 队</td>
+                <td>10.00 万</td>
+                <td>决赛综合成绩第 2 名</td>
+              </tr>
+              <tr>
+                <th scope="row">三等奖 · 应用突破奖</th>
+                <td>1 队</td>
+                <td>6.00 万</td>
+                <td>决赛综合成绩第 3 名</td>
+              </tr>
+              <tr>
+                <th scope="row">灵感破界奖</th>
+                <td>1 队</td>
+                <td>2.00 万</td>
+                <td>AI 应用构想有新意、可验证，表达清楚</td>
+              </tr>
+              <tr>
+                <th scope="row">极客匠心奖</th>
+                <td>1 队</td>
+                <td>2.00 万</td>
+                <td>技术方案突出，模型集成与工程实现扎实</td>
+              </tr>
+              <tr>
+                <th scope="row">场景焕新奖</th>
+                <td>1 队</td>
+                <td>2.00 万</td>
+                <td>有落地潜力，能明确改善实际问题</td>
+              </tr>
+              <tr>
+                <th scope="row">新锐跃迁奖</th>
+                <td>1 队</td>
+                <td>1.00 万</td>
+                <td>作品完成度高，赛期内经过充分测试与迭代</td>
+              </tr>
+              <tr>
+                <th scope="row">开放引力优秀奖</th>
+                <td>3 队</td>
+                <td>1.00 万</td>
+                <td>十强中其余完成决赛并通过资格核验的队伍</td>
+              </tr>
+              <tr>
+                <th scope="row">开放引力优胜奖</th>
+                <td>20 队</td>
+                <td>0.20 万</td>
+                <td>三十强中未进十强、完成复赛并通过资格核验的队伍</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="award-resources">
+            另有 <strong>15 万元 Token 激励</strong> 和 <strong>15 万元软件授权</strong>，三项合计
+            80 万元。算力支持另计。
+          </p>
+        </div>
+        <p class="organizer-note">最终解释权由主办方所有。</p>
+      </section>
+      <section class="slide gift-page" aria-label="免费 Token">
+        <div class="ambient"></div>
+        <div class="pad">
+          <div class="section">课程与资源</div>
+          <h2>Token 额度怎么发？</h2>
+          <p class="stream-bonus">观看直播并完成报名，合计可领 <strong>30 Token</strong>。</p>
+          <table class="distribution">
+            <thead>
+              <tr>
+                <th>权益</th>
+                <th>领取对象</th>
+                <th>发放时间</th>
+                <th>有效期至</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">校园注册券</th>
+                <td>前 50 名现场签到并通过注册核验者</td>
+                <td>现场当天</td>
+                <td>2027.01.31</td>
+              </tr>
+              <tr>
+                <th scope="row">报名轮 Token</th>
+                <td>前 200 个有效项目</td>
+                <td>12.02–01.08 每日审核</td>
+                <td>2027.01.31</td>
+              </tr>
+              <tr>
+                <th scope="row">复赛轮 Token</th>
+                <td>复赛项目中 30 个获发额度</td>
+                <td>01.15 确认名单后</td>
+                <td>2027.01.31</td>
+              </tr>
+              <tr>
+                <th scope="row">决赛轮 Token</th>
+                <td>入围决赛的前十名</td>
+                <td>01.20 确认名单后</td>
+                <td>2027.01.31</td>
+              </tr>
+              <tr>
+                <th scope="row">推荐奖励</th>
+                <td>被推荐项目完成报名及作品核验</td>
+                <td>01.15 发放已确认奖励</td>
+                <td>2027.02.15</td>
+              </tr>
+              <tr>
+                <th scope="row">开源任务</th>
+                <td>体验 100 份，有效贡献 50 份</td>
+                <td>01.20 前</td>
+                <td>2027.02.15</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="stage-summary">
+            <div class="stage-options" role="group" aria-label="查看各轮累计额度">
+              <button data-stage="0" aria-pressed="false">报名 200 元</button
+              ><button data-stage="1" aria-pressed="false">复赛 +500 元</button
+              ><button data-stage="2" aria-pressed="true">决赛 +1,000 元</button>
+            </div>
+            <p class="total" aria-live="polite">决赛前十名，每队累计最高 <b>1,700 元</b></p>
+          </div>
+        </div>
+        <p class="organizer-note">最终解释权由主办方所有。</p>
+      </section>
+      <section class="slide schedule" aria-label="关键赛程">
+        <div class="pad">
+          <div class="enter">
+            <div class="section">关键赛程</div>
+            <h2>现在报名，<br />1 月盐城见。</h2>
+            <p class="lead">外地决赛队每队 1 名指定代表可获往返交通及住宿支持。</p>
+            <svg
+              class="map-pixels"
+              viewBox="0 0 290 60"
+              aria-label="报名到决赛的五个节点"
+              role="img"
+              shape-rendering="crispEdges"
+            >
+              <path
+                d="M8 44H62V30H118V42H175V20H230V9H272"
+                fill="none"
+                stroke="#76666a"
+                stroke-width="3"
+              />
+              <path
+                class="route-light"
+                pathLength="100"
+                d="M8 44H62V30H118V42H175V20H230V9H272"
+                fill="none"
+                stroke="#ffcfaf"
+                stroke-width="3"
+              />
+              <rect x="5" y="40" width="9" height="9" fill="#efc0a0" />
+              <rect x="58" y="26" width="9" height="9" fill="#efc0a0" />
+              <rect x="114" y="38" width="9" height="9" fill="#efc0a0" />
+              <rect x="171" y="16" width="9" height="9" fill="#efc0a0" />
+              <rect x="266" y="5" width="9" height="9" fill="#efc0a0" />
+            </svg>
+            <div class="map-controls" role="group" aria-label="点亮赛程节点">
+              <button aria-label="报名" aria-pressed="false">01</button
+              ><button aria-label="交作品" aria-pressed="false">02</button
+              ><button aria-label="50强" aria-pressed="false">03</button
+              ><button aria-label="30强" aria-pressed="false">04</button
+              ><button aria-label="线下决赛" aria-pressed="false">05</button>
+            </div>
+          </div>
+          <div class="timeline enter late">
+            <div>
+              <time>12.02 起</time>
+              <p>开放报名<small>2027 年 1 月 8 日 18:00 截止</small></p>
+            </div>
+            <div>
+              <time>01.10</time>
+              <p>作品提交截止<small>当天 18:00 前提交</small></p>
+            </div>
+            <div>
+              <time>01.11–15</time>
+              <p>50 强入围线上复赛<small>初赛评出 50 队，1 月 16–17 日在线答辩</small></p>
+            </div>
+            <div>
+              <time>01.18–20</time>
+              <p>30 强获得决赛资格<small>从线上复赛队伍中选出，现金奖覆盖 30 强</small></p>
+            </div>
+            <div>
+              <time>01.23</time>
+              <p>30 强赴盐城路演<small>入围决赛的 30 支队伍现场展示作品，角逐最终名次</small></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="slide lesson" aria-label="免费实战课">
+        <div class="ambient"></div>
+        <div class="pad">
+          <div class="section">课程与资源</div>
+          <h2>6 节免费实战直播课</h2>
+          <ol class="course-plan">
+            <li><time>12.21</time><strong>需求识别与产品构思</strong></li>
+            <li><time>12.23</time><strong>AI 辅助开发与快速原型</strong></li>
+            <li><time>12.26</time><strong>社区平台模型接入</strong></li>
+            <li><time>12.29</time><strong>知识应用与智能体协作</strong></li>
+            <li><time>01.05</time><strong>作品整理与提交</strong></li>
+            <li><time>01.08</time><strong>测试改进与应用成本</strong></li>
+          </ol>
+          <p class="course-info">
+            <strong>每节 19:00–20:30</strong>　讲解、实操、答疑，配套课件、示例工程和回放。
+          </p>
+        </div>
+      </section>
+      <section class="slide careers" aria-label="实习机会">
+        <div class="ambient"></div>
+        <div class="pad">
+          <div class="section">社区与就业</div>
+          <h2>与 CEO 面对面，走进真实岗位</h2>
+          <div class="career-grid">
+            <div>
+              <strong class="open-count">10+</strong>
+              <h3>个实习岗位开放</h3>
+              <p>
+                参赛或入驻的学生有机会与大厂 CEO 面对面，参与百万年薪计划。实习表现优异者可转正。
+              </p>
+            </div>
+            <ul>
+              <li>技术支持</li>
+              <li>市场</li>
+              <li>测试开发</li>
+              <li>运维</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="slide" aria-label="合作伙伴">
+        <div class="ambient"></div>
+        <div class="pad">
+          <div class="section">合作招募</div>
+          <h2>想把黑客松带进你的学校或社区？</h2>
+          <div class="partnerrows enter late">
+            <div><b>我是高校社团</b><span>邀请校园行到校，带同学现场组队。</span></div>
+            <div><b>我是开发者社区</b><span>带一个做过的项目来，一起办场实战分享。</span></div>
+            <div><b>我是企业伙伴</b><span>带一道真实业务难题，或派导师一起指导作品。</span></div>
+          </div>
+          <p class="partner-cta">联系赛事运营，发一句「我来自哪儿，想一起做什么」。</p>
+          <p class="fine">幼儿园讲师这次先下课，小朋友的脑洞留在场上。</p>
+        </div>
+      </section>
+      <section class="slide close" aria-label="入群与正式报名">
+        <div class="ambient"></div>
+        <div class="pad">
+          <div class="enter">
+            <div class="section">开放引力 OPC 黑客松　盐城站</div>
+            <h2>进群，报比赛</h2>
+            <div class="end-step">
+              <b>扫码入群</b>
+              <p>进赛事交流群，看通知、找队友。</p>
+            </div>
+            <div class="end-step">
+              <b>正式报名</b>
+              <p>报名链接待发布。<br />填写队伍信息并提交项目简述，才算报名。</p>
+            </div>
+            <p class="end-deadline">报名截止　2027 年 1 月 8 日 18:00</p>
+          </div>
+          <div class="end-codes">
+            <figure>
+              <img src="assets/registration/community-qr.png" alt="赛事交流群二维码" />
+              <figcaption>扫码进赛事交流群</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <button class="community-mini" type="button" aria-label="放大赛事交流群二维码">
+        <img src="assets/registration/community-qr.png" alt="赛事交流群二维码" /><span>扫码入群</span>
+      </button>
+      <nav class="foot" aria-label="放映控制">
+        <span id="count" aria-live="polite"></span
+        ><span class="rail" role="group" aria-label="跳转到指定页"></span>
+        <div class="ctrl">
+          <button id="prev" aria-label="上一页" title="上一页（←）">‹</button
+          ><button id="next" aria-label="下一页" title="下一页（→ 或空格）">›</button
+          ><button id="full" aria-label="切换全屏" title="全屏（F）">⛶</button>
+        </div>
+      </nav>
+      <dialog class="photo-view">
+        <button class="dismiss" aria-label="关闭大图">×</button><img alt="" />
+        <p></p>
+      </dialog>
+    </main>
+    <script src="slides.js"></script>
+  </body>
+</html>
