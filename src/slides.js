@@ -25,6 +25,7 @@ function show(n) {
     b.setAttribute("aria-current", String(i === index));
   });
   document.querySelector(".corner-codes").hidden = slides[index].matches(".welcome, .close");
+  document.querySelector("#campus-note").hidden = !slides[index].dataset.note;
   prev.disabled = index === 0;
   next.disabled = index === slides.length - 1;
   history.replaceState(null, "", "#" + (index + 1));
@@ -46,7 +47,7 @@ next.onclick = () => show(index + 1);
 full.onclick = fullscreen;
 addEventListener("hashchange", fromHash);
 addEventListener("keydown", (e) => {
-  if (document.querySelector(".photo-view").open) return;
+  if (document.querySelector(".stage dialog[open]")) return;
   if (e.altKey || e.metaKey || e.ctrlKey) return;
   if (e.key === " " && e.target instanceof HTMLButtonElement) return;
   let m = {
@@ -175,7 +176,7 @@ function rollNumber(node, target, suffix = "") {
   paint(begin);
 }
 
-const stageBtns = [...document.querySelectorAll("[data-stage]")],
+const stageBtns = [...document.querySelectorAll(".stage-options [data-stage]")],
   totals = ["200", "700", "1,700"],
   stageNames = ["首轮报名审核通过", "晋级复赛", "决赛前十名"];
 stageBtns.forEach(
@@ -189,7 +190,7 @@ stageBtns.forEach(
 );
 
 const photoView = document.querySelector(".photo-view");
-for (const button of document.querySelectorAll(".corner-codes button, .welcome-codes button")) {
+for (const button of document.querySelectorAll(".corner-codes button, .welcome-codes button, .closing-qr")) {
   const source = button.querySelector("img");
   button.onclick = () => {
     const img = photoView.querySelector("img");

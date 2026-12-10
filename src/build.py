@@ -16,17 +16,21 @@ def embed_images(text):
         content = base64.b64encode(path.read_bytes()).decode("ascii")
         return f"{match.group('prefix')}data:{mime};base64,{content}"
 
-    return re.sub(r"""(?P<prefix>src="|url\(["']?)(?P<path>assets/[^)"']+)""", data_url, text)
+    return re.sub(r"""(?P<prefix>src="|data-img="|url\(["']?)(?P<path>assets/[^)"']+)""", data_url, text)
 
 
 def build():
     html = embed_images((SOURCE / "index.html").read_text(encoding="utf-8"))
-    css = embed_images((SOURCE / "slides.css").read_text(encoding="utf-8"))
-    js = (SOURCE / "slides.js").read_text(encoding="utf-8")
-    for pattern, block in [
-        (r'<link rel="stylesheet" href="slides\.css"\s*/?>', f"<style>\n{css}</style>"),
-        (r'<script src="slides\.js"></script>', f"<script>\n{js}</script>"),
-    ]:
+    styles = ("slides.css", "campus.css")
+    scripts = ("slides.js", "campus.js")
+    replacements = []
+    for name in styles:
+        css = embed_images((SOURCE / name).read_text(encoding="utf-8"))
+        replacements.append((fr'<link rel="stylesheet" href="{re.escape(name)}"\s*/?>', f"<style>\n{css}</style>"))
+    for name in scripts:
+        js = (SOURCE / name).read_text(encoding="utf-8")
+        replacements.append((fr'<script src="{re.escape(name)}"></script>', f"<script>\n{js}</script>"))
+    for pattern, block in replacements:
         html, count = re.subn(pattern, lambda _: block, html)
         if count != 1:
             raise ValueError(f"Expected one source reference matching {pattern}, found {count}")

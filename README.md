@@ -1,13 +1,13 @@
 # 开放引力 OPC 黑客松大赛 · 盐城站
 
-盐城站预热直播的 13 页放映稿。[在线放映](https://www.secondplanet.cc/events/yancheng-live/index.html)
+盐城师范学院校园分享与开放引力 OPC 黑客松宣讲，共 60 页。[在线放映](https://crazypangpang.github.io/yancheng-hackathon-live/)
 
 ## 现场放映
 
 双击根目录的 [index.html](index.html) 即可离线放映。图片、二维码、样式和交互脚本均已嵌入，拷贝到现场电脑时只需这一个文件。
 
 - 按 ← / → 翻页，按 F 切换全屏，按 Home 回欢迎页，按 End 直达报名说明。
-- 点击底部页码圆点可直接跳页。点击赛事照片、推特截图或欢迎页、右下角的二维码可放大，按 Esc 关闭。
+- 点击底部页码可直接跳页，点击「目录」可跳到校园分享议程。点击赛事照片、推特截图或各页的二维码可放大，按 Esc 关闭。校园分享页可按 N 打开主讲提示。
 
 ## 文件与维护
 
@@ -17,14 +17,16 @@
 ├── index.html                 离线放映成品，可单独拷走
 ├── README.md                  放映说明与页码索引
 └── src/
-    ├── index.html             13 页文案、奖项表与赛程
+    ├── index.html             60 页讲稿内容、奖项表与赛程
     ├── slides.css             布局、颜色与动画
     ├── slides.js              翻页、放大图片与页内交互
+    ├── campus.css / campus.js 校园分享页布局与交互
     ├── build.py               生成根目录的放映成品
     └── assets/
         ├── branding/          活动主视觉与单位标识
         ├── photos/            WAIC、智极松现场照片
         ├── screenshots/       Paul Graham 原帖与幼儿园案例截图
+        ├── campus/            校园分享用图与视频封面
         └── registration/      领券与赛事交流群二维码
 ```
 
@@ -47,3 +49,5 @@ python3 src/build.py
 | 5 | 招募范围、报名与作品提交方式 | 12 | 高校社团和社区合作招募 |
 | 6 | Paul Graham 三条原帖与中文译文 | 13 | 入群二维码、正式报名步骤与截止时间 |
 | 7 | 30 强的九项现金奖、名额及评选条件 | | |
+
+第 13 页是校园分享目录。其后的七章为 OpenCSG、AI 工程、Bot 实操、黑客松案例、WAIC 八强、赛程奖池及盐城 OPC 社区与实习。
