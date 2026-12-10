@@ -52,33 +52,6 @@
     calendar.textContent = moved ? "日历草稿 · 周六 19:00" : "日历草稿 · 周五 19:00";
   };
 
-  const material = document.querySelector("#mat-b-card");
-  const toggleMaterial = document.querySelector("#mat-b-toggle");
-  const reveal = document.querySelector(".campus-toggle-answer");
-  const answer = document.querySelector("#bot-answer");
-  const renderAnswer = () => {
-    const provided = toggleMaterial.getAttribute("aria-pressed") === "true";
-    answer.textContent = provided
-      ? "验收结论（材料 A + B 齐全）：第 18 名属于 30 强，可获得现金奖（开放引力优胜奖 2,000 元），但领不到决赛轮前十名的 1,000 元模型调用额度。合格的 Bot 必须分别引用材料 A 和材料 B。"
-      : "验收结论（已删掉材料 B）：只剩材料 A 的现金奖规则，缺少 1,000 元额度的发放范围。合格的 Bot 须回答“信息不足，无法判断额度资格”。";
-  };
-  renderAnswer();
-  toggleMaterial.onclick = () => {
-    const provided = toggleMaterial.getAttribute("aria-pressed") !== "true";
-    toggleMaterial.setAttribute("aria-pressed", String(provided));
-    toggleMaterial.classList.toggle("campus-off", !provided);
-    material.classList.toggle("campus-removed", !provided);
-    toggleMaterial.textContent = provided
-      ? "✓ 材料 B 已提供（点击模拟删掉）"
-      : "✕ 材料 B 已移除（点击恢复）";
-    renderAnswer();
-  };
-  reveal.onclick = () => {
-    answer.hidden = !answer.hidden;
-    reveal.setAttribute("aria-expanded", String(!answer.hidden));
-    reveal.textContent = answer.hidden ? "揭晓验收标准答案" : "收起标准答案";
-  };
-
   const dateButtons = [...document.querySelectorAll(".campus-tl-pick")];
   const dates = [...document.querySelectorAll(".campus-timeline .campus-tl-item")];
   const selectDate = (selected) => {

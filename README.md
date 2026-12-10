@@ -1,6 +1,6 @@
 # 开放引力 OPC 黑客松大赛 · 盐城站
 
-盐城师范学院校园分享与开放引力 OPC 黑客松宣讲，共 60 页。[在线放映](https://crazypangpang.github.io/yancheng-hackathon-live/)
+盐城师范学院校园分享与开放引力 OPC 黑客松宣讲，共 50 页。[在线放映](https://crazypangpang.github.io/yancheng-hackathon-live/)
 
 ## 现场放映
 
@@ -17,7 +17,7 @@
 ├── index.html                 离线放映成品，可单独拷走
 ├── README.md                  放映说明与页码索引
 └── src/
-    ├── index.html             60 页讲稿内容、奖项表与赛程
+    ├── index.html             50 页讲稿内容、奖项表与赛程
     ├── slides.css             布局、颜色与动画
     ├── slides.js              翻页、放大图片与页内交互
     ├── campus.css / campus.js 校园分享页布局与交互
@@ -47,7 +47,7 @@ python3 src/build.py
 | 3 | 开放传神与 OpenCSG 社区 | 10 | 6 节免费实战直播课 |
 | 4 | 往届赛事记录与现场照片 | 11 | 实习岗位与企业交流 |
 | 5 | 招募范围、报名与作品提交方式 | 12 | 高校社团和社区合作招募 |
-| 6 | Paul Graham 三条原帖与中文译文 | 13 | 入群二维码、正式报名步骤与截止时间 |
+| 6 | Paul Graham 三条原帖与中文译文 | 50 | 入群二维码、正式报名步骤与截止时间 |
 | 7 | 30 强的九项现金奖、名额及评选条件 | | |
 
-第 13 页是校园分享目录。其后的七章为 OpenCSG、AI 工程、Bot 实操、黑客松案例、WAIC 八强、赛程奖池及盐城 OPC 社区与实习。
+第 13 页是校园分享目录。其后的五章为 OpenCSG、黑客松案例、WAIC 八强、赛程奖池及盐城 OPC 社区与实习。
